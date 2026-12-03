@@ -747,3 +747,26 @@ blockquote.zitat p::before { content: "「"; } blockquote.zitat p::after { conte
 blockquote.zitat cite { display: block; margin-top: 0.15rem; font-style: normal; font-size: 0.8rem; color: var(--ink-soft); }
 blockquote.zitat cite::before { content: "――"; }
 blockquote.zitat rt { font-size: 0.55em; }
+
+/* ---------------- 工作ページ（basteln.html） ---------------- */
+.galerie { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.6rem 1.4rem; margin: 1.6rem 0 0.6rem; }
+.galerie figure { margin: 0; }
+.galerie .rahmen { border: 1.5px solid var(--ink); background: #fff; padding: 5px; cursor: zoom-in; display: block; width: 100%; }
+.galerie .rahmen:hover { box-shadow: 5px 6px 0 rgba(162,59,50,0.22); }
+.galerie .rahmen img { width: 100%; }
+.galerie figcaption { margin-top: 0.5rem; font-size: 0.88rem; line-height: 1.8; color: var(--ink); }
+.galerie figcaption .nr { font-family: var(--serif-latin); color: var(--route-deep); margin-right: 0.4em; }
+.galerie figcaption .stelle { color: var(--route-deep); }
+.galerie.gross { grid-template-columns: repeat(auto-fill, minmax(22rem, 1fr)); }
+@media (max-width: 40rem) { .galerie, .galerie.gross { grid-template-columns: 1fr; } }
+.werkstatt { margin: 1.6rem 0 0; padding: 0.9rem 1.2rem 0.9rem; border: 1px dashed var(--line); background: rgba(255,252,243,0.5); }
+.werkstatt h3 { margin: 0 0 0.4rem; font-size: 1rem; letter-spacing: 0.12em; }
+.werkstatt .dl-liste li { margin: 0.25rem 0; padding: 0.2rem 0 0.2rem 1.3rem; text-indent: -1.3rem; font-size: 0.95rem; line-height: 1.75; }
+.werkstatt ol.anleitung { margin: 0.6rem 0 0.2rem; padding-left: 1.4rem; font-size: 0.92rem; line-height: 1.9; }
+.werkstatt ol.anleitung li { margin: 0.2rem 0; }
+.nachweise { font-size: 0.88rem; line-height: 1.9; }
+.nachweise dt { font-weight: 700; letter-spacing: 0.1em; margin-top: 0.8rem; }
+.nachweise dd { margin: 0.1rem 0 0 1.2rem; color: var(--ink-soft); overflow-wrap: anywhere; }
+section.basteln-teil > p { margin: 0.8rem 0; }
+.basteln-teil .karte { margin-top: 1.4rem; }
+.basteln-teil h2.abschnitt + .karte { border-top: 0; padding-top: 0.4rem; margin-top: 1.2rem; }
